@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How Much I Love You</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: #080a12;
+            color: white;
+
+            font-family: Georgia, serif;
+
+            display: flex;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+        .letter {
+            width: 90%;
+            max-width: 650px;
+
+            padding: 70px 0;
+
+            animation: appear 1.2s ease;
+        }
+
+        .star {
+            font-size: 25px;
+            margin-bottom: 20px;
+
+            animation: glow 2.5s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: normal;
+
+            margin: 0;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+
+            color: #9fa4b5;
+        }
+
+        .content {
+            margin-top: 45px;
+
+            text-align: left;
+
+            font-size: 15px;
+            line-height: 1.9;
+
+            color: #d8dae2;
+        }
+
+        .content p {
+            margin-bottom: 25px;
+        }
+
+        .signature {
+            margin-top: 40px;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+        .from {
+            margin-top: 8px;
+
+            text-align: center;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            color: #8f94a5;
+        }
+
+        .back {
+            display: inline-block;
+
+            margin-top: 40px;
+
+            color: #8f94a5;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: white;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes glow {
+
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="letter">
+
+        <div class="star">✦</div>
+
+        <h1>How much I love you</h1>
+
+        <div class="subtitle">
+            More than words could ever explain.
+        </div>
+
+        <div class="content">
+
+            <p>
+                My dearest Grace,
+            </p>
+
+            <p>
+                Where do I even begin to express the depth of my love for you?
+                Words often fall short when trying to capture the magnitude
+                of emotions that swirl within me whenever I think of you.
+                But I'll try my best to convey just how much you mean to me.
+            </p>
+
+            <p>
+                From the moment you walked into my life, you brought with you
+                a light that illuminated even the darkest corners of my soul.
+                Your presence alone has the power to turn the ordinary into
+                something extraordinary, filling every moment with warmth,
+                laughter, and love.
+            </p>
+
+            <p>
+                I love you not just for the person you are, but for the way
+                you make me feel cherished, understood, and truly alive.
+                You see me in a way that no one else ever has, embracing
+                every flaw and imperfection with unwavering acceptance and love.
+            </p>
+
+            <p>
+                In your arms, I've found my safe haven, a place where I can
+                be vulnerable and authentic without fear of judgement or rejection.
+                You've taught me what it means to love and be loved in return,
+                showing me that true love knows no bounds and transcends all obstacles.
+            </p>
+
+            <p>
+                You are my rock, my anchor in the stormy seas of life, guiding
+                me with your steady presence and unwavering support.
+                With you by my side, I feel invincible.
+            </p>
+
+        </div>
+
+        <div class="signature">
+            ♡
+        </div>
+
+        <div class="from">
+            Love, Gio
+        </div>
+
+        <a class="back" href="letters.html">
+            ← back to letters
+        </a>
+
+    </div>
+
+    <script>
+    localStorage.setItem("loveRead", "true");
+</script>
+
+</body>
+
+</html>

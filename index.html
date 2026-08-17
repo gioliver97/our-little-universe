@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Little Universe</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #080D1C;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .star {
+    position: absolute;
+    top: 38%;
+    font-size: 50px;
+    color: white;
+    opacity: 0;
+    transform: scale(0.3);
+    text-shadow:
+        0 0 10px white,
+        0 0 25px rgba(255, 255, 255, 0.6),
+        0 0 45px rgba(150, 180, 255, 0.4);
+
+    animation: starAppear 2s ease-out forwards;
+}
+
+@keyframes starAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.message {
+    position: absolute;
+    top: 48%;
+    text-align: center;
+    color: white;
+    opacity: 0;
+    animation: messageAppear 2s ease-out forwards;
+    animation-delay: 2s;
+}
+
+.message h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.message p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    margin-top: 14px;
+    opacity: 0.7;
+}
+
+.message button {
+    margin-top: 30px;
+    padding: 10px 22px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 30px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.message button:hover {
+    border-color: white;
+    color: white;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+@keyframes messageAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="star">✦</div>
+
+    <div class="message">
+        <h1>I found a little star.</h1>
+        <p>I think it looks a little like you.</p>
+        <button onclick="nextPage()">follow the star →</button>
+    </div>
+
+</body>
+<script>
+    function nextPage() {
+        window.location.href = "secret.html";
+    }
+</script>
+</html>

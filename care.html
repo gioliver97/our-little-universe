@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How Much I Care</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: #080a12;
+            color: white;
+
+            font-family: Georgia, serif;
+
+            display: flex;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+        .letter {
+            width: 90%;
+            max-width: 650px;
+
+            padding: 70px 0;
+
+            animation: appear 1.2s ease;
+        }
+
+        .star {
+            font-size: 25px;
+            margin-bottom: 20px;
+
+            animation: glow 2.5s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: normal;
+
+            margin: 0;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+
+            color: #9fa4b5;
+        }
+
+        .content {
+            margin-top: 45px;
+
+            text-align: left;
+
+            font-size: 15px;
+            line-height: 1.9;
+
+            color: #d8dae2;
+        }
+
+        .content p {
+            margin-bottom: 25px;
+        }
+
+        .signature {
+            margin-top: 40px;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+        .from {
+            margin-top: 8px;
+
+            text-align: center;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            color: #8f94a5;
+        }
+
+        .back {
+            display: inline-block;
+
+            margin-top: 40px;
+
+            color: #8f94a5;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: white;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes glow {
+
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="letter">
+
+        <div class="star">✦</div>
+
+        <h1>How much I care</h1>
+
+        <div class="subtitle">
+            You mean more to me than you know.
+        </div>
+
+        <div class="content">
+
+            <p>
+                My beloved baby,
+            </p>
+
+            <p>
+                As i sit here, penning these words, I'm overwhelmed by the depth
+                of emotions swirling within me. Each beat of my heart echoes
+                your name, resonating with an intensity that words can barely
+                encapsulate. I want you to know, beyond any shadow of doubt,
+                just how profoundly I care for you.
+            </p>
+
+            <p>
+                From the moment our paths were intertwined, you've become
+                the focal point of my universe. Your presence alone can soothe
+                my weary soul. Every moment spent in your presence feels like
+                a precious gift, a treasure I hold close to my heart.
+            </p>
+
+            <p>
+                In your arms, I've found solace and sanctuary, a safe haven
+                where I'm free to be my true self without fear of reservation.
+                Your unwavering support and unwavering belief in me have fueled
+                my dreams and aspirations, propelling me towards greatness
+                with a steadfast determination.
+            </p>
+
+            <p>
+                Know this, my love, i am here for you, today, tomorrow, and always.
+                Through every trial and triumph, I'll stand by your side,
+                offering my strength and unwavering devotion.
+            </p>
+
+            <p>
+                You are my rock, my anchor, and my greatest love, and i cherish
+                you more than words can say.
+            </p>
+
+        </div>
+
+        <div class="signature">
+            ♡
+        </div>
+
+        <div class="from">
+            Forever and always, Gio
+        </div>
+
+        <a class="back" href="letters.html">
+            ← back to letters
+        </a>
+
+    </div>
+
+    <script>
+    localStorage.setItem("careRead", "true");
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Open When You Need Motivation</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: #080a12;
+            color: white;
+
+            font-family: Georgia, serif;
+
+            display: flex;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+        .letter {
+            width: 90%;
+            max-width: 650px;
+
+            padding: 70px 0;
+
+            animation: appear 1.2s ease;
+        }
+
+        .star {
+            font-size: 25px;
+            margin-bottom: 20px;
+
+            animation: glow 2.5s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: normal;
+
+            margin: 0;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+
+            color: #9fa4b5;
+        }
+
+        .content {
+            margin-top: 45px;
+
+            text-align: left;
+
+            font-size: 15px;
+            line-height: 1.9;
+
+            color: #d8dae2;
+        }
+
+        .content p {
+            margin-bottom: 25px;
+        }
+
+        .signature {
+            margin-top: 40px;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+        .from {
+            margin-top: 8px;
+
+            text-align: center;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            color: #8f94a5;
+        }
+
+        .back {
+            display: inline-block;
+
+            margin-top: 40px;
+
+            color: #8f94a5;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: white;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes glow {
+
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="letter">
+
+        <div class="star">✦</div>
+
+        <h1>Open when you're mad at me</h1>
+
+        <div class="subtitle">
+            I believe in you, always.
+        </div>
+
+        <div class="content">
+
+            <p>
+                Hey baby,
+            </p>
+
+            <p>
+                I know you're mad at me right now, and I'm really sorry for 
+                whatever I did to upset you. Your feelings are valid, and I 
+                want to understand what went wrong so we can work through it 
+                together.
+            </p>
+
+            <p>
+                Take a deep breath and let's try to communicate openly.
+                I don't want you to hold on to anger or frustration. Our 
+                relationship is too important to let misunderstandings or 
+                mistakes come between us.
+            </p>
+
+            <p>
+                Please know that I never intend to hurt you, and I'll 
+                willing to do whatever it takes to make things right. 
+                Remember the good times we've shared and the love we have 
+                for each other.
+            </p>
+
+            <p>
+                Every relationship has its ups and downs, but it's how 
+                we handle these moments that define us. Let's use this as 
+                an opportunity to grow stronger together.
+            </p>
+
+            <p>
+                When you're ready, I'm here to listen and to talk. We can
+                work through this, no matter how big or small the issue is.
+                I believe in us and in our ability to overcome anything 
+                that comes our way. I love you deeply, and I'm committed to 
+                making things better.
+            </p>
+
+        </div>
+
+        <div class="signature">
+            ♡
+        </div>
+
+        <div class="from">
+            With all my heart, Gio
+        </div>
+
+        <a class="back" href="letters.html">
+            ← back to letters
+        </a>
+
+    </div>
+
+    <script>
+    localStorage.setItem("motivationRead", "true");
+</script>
+
+</body>
+
+</html>

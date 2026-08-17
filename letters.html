@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Open When...</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: #080a12;
+            color: white;
+
+            font-family: Georgia, serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+        }
+
+        .letters {
+            width: 90%;
+            max-width: 650px;
+
+            padding: 40px 0;
+
+            animation: appear 1.2s ease;
+        }
+
+        .star {
+            font-size: 25px;
+            margin-bottom: 15px;
+
+            animation: glow 2.5s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 34px;
+            font-weight: normal;
+
+            margin: 0;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+
+            color: #9fa4b5;
+        }
+
+        .letter-list {
+            margin-top: 35px;
+
+            display: flex;
+            flex-direction: column;
+
+            gap: 10px;
+        }
+
+        .letter {
+            width: 100%;
+
+            padding: 15px 18px;
+
+            background: rgba(255, 255, 255, 0.02);
+
+            border: 1px solid rgba(255, 255, 255, 0.15);
+
+            border-radius: 12px;
+
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 14px;
+
+            transition: 0.3s ease;
+        }
+
+        .letter:hover {
+            transform: translateX(5px);
+
+            border-color: rgba(255, 255, 255, 0.45);
+
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .letter span {
+            color: #8f94a5;
+            margin-right: 8px;
+        }
+
+        .back {
+            display: inline-block;
+
+            margin-top: 35px;
+
+            color: #8f94a5;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: white;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes glow {
+
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="letters">
+
+        <div class="star">✦</div>
+
+        <h1>Open when...</h1>
+
+        <div class="subtitle">
+            For every version of you.
+        </div>
+
+
+        <div class="letter-list">
+
+            <a class="letter" href="happy.html">
+                <span>♡</span>
+                you're happy
+            </a>
+
+            <a class="letter" href="crying.html">
+                <span>♡</span>
+                you're crying
+            </a>
+
+            <a class="letter" href="tired.html">
+                <span>♡</span>
+                you're tired
+            </a>
+
+            <a class="letter" href="missme.html">
+                <span>♡</span>
+                you miss me
+            </a>
+
+            <a class="letter" href="motivation.html">
+                <span>♡</span>
+                you're mad at me
+            </a>
+
+            <a class="letter" href="love.html">
+                <span>♡</span>
+                you need to know how much I love you
+            </a>
+
+            <a class="letter" href="care.html">
+                <span>♡</span>
+                you need to know how much I care
+            </a>
+
+            <a class="letter" href="#">
+                <span>✦</span>
+                you've read all the letters
+            </a>
+
+        </div>
+
+
+        <a class="back" href="home.html">
+            ← back to our little universe
+        </a>
+
+    </div>
+
+    <script>
+    if (localStorage.getItem("happyRead") === "true") {
+        document.querySelector('a[href="happy.html"] span').textContent = "✓";
+    }
+    if (localStorage.getItem("cryingRead") === "true") {
+    document.querySelector('a[href="crying.html"] span').textContent = "✓";
+}
+if (localStorage.getItem("tiredRead") === "true") {
+    document.querySelector('a[href="tired.html"] span').textContent = "✓";
+}
+if (localStorage.getItem("missmeRead") === "true") {
+    document.querySelector('a[href="missme.html"] span').textContent = "✓";
+}
+if (localStorage.getItem("motivationRead") === "true") {
+    document.querySelector('a[href="motivation.html"] span').textContent = "✓";
+}
+if (localStorage.getItem("loveRead") === "true") {
+    document.querySelector('a[href="love.html"] span').textContent = "✓";
+}
+if (localStorage.getItem("careRead") === "true") {
+    document.querySelector('a[href="care.html"] span').textContent = "✓";
+}
+if (
+    localStorage.getItem("happyRead") === "true" &&
+    localStorage.getItem("cryingRead") === "true" &&
+    localStorage.getItem("tiredRead") === "true" &&
+    localStorage.getItem("missmeRead") === "true" &&
+    localStorage.getItem("motivationRead") === "true" &&
+    localStorage.getItem("loveRead") === "true" &&
+    localStorage.getItem("careRead") === "true"
+) {
+    document.querySelector('a[href="#"]').href = "final.html";
+}
+</script>
+
+</body>
+
+</html>

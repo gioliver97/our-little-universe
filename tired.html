@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Open When You're Tired</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: #080a12;
+            color: white;
+
+            font-family: Georgia, serif;
+
+            display: flex;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+        .letter {
+            width: 90%;
+            max-width: 650px;
+
+            padding: 70px 0;
+
+            animation: appear 1.2s ease;
+        }
+
+        .star {
+            font-size: 25px;
+            margin-bottom: 20px;
+
+            animation: glow 2.5s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: normal;
+
+            margin: 0;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+
+            color: #9fa4b5;
+        }
+
+        .content {
+            margin-top: 45px;
+
+            text-align: left;
+
+            font-size: 15px;
+            line-height: 1.9;
+
+            color: #d8dae2;
+        }
+
+        .content p {
+            margin-bottom: 25px;
+        }
+
+        .signature {
+            margin-top: 40px;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+        .from {
+            margin-top: 8px;
+
+            text-align: center;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            color: #8f94a5;
+        }
+
+        .back {
+            display: inline-block;
+
+            margin-top: 40px;
+
+            color: #8f94a5;
+
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: white;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes glow {
+
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="letter">
+
+        <div class="star">✦</div>
+
+        <h1>Open when you're tired</h1>
+
+        <div class="subtitle">
+            You deserve to rest, too.
+        </div>
+
+        <div class="content">
+
+            <p>
+                Hey my baby,
+            </p>
+
+            <p>
+                I know you're feeling exhausted right now, and I wish I could
+                be here to help you relax. Life can be overwhelming, and it's
+                okay to feel tired. Remember to take a deep breath and give
+                yourself a moment to unwind.
+            </p>
+
+            <p>
+                You've been working so hard, and you deserve a break.
+                Close your eyes and imagine us together in a peaceful place.
+                Maybe it's a cozy cabin in the mountains or a serene beach
+                at sunset.
+            </p>
+
+            <p>
+                Feel the tension melting away as you picture us there,
+                just enjoying each other's company.
+            </p>
+
+            <p>
+                I want you to know how much I appreciate everything you do.
+                Your dedication and hard work don't go unnoticed. But it's
+                also important to take care of yourself.
+            </p>
+
+            <p>
+                So, please, take some time to rest. Whether it's a nap,
+                or just sitting quietly with your thoughts, you deserve it.
+            </p>
+
+            <p>
+                I'm always here for you, cheering you on and supporting you.
+                Even when you're tired, remember that you are loved and
+                appreciated more than words can express.
+            </p>
+
+            <p>
+                Take it easy, my love, and recharge your energy. We'll face
+                everything together once you've had some time to rest.
+            </p>
+
+        </div>
+
+        <div class="signature">
+            ♡
+        </div>
+
+        <div class="from">
+            With all my love, Gio
+        </div>
+
+        <a class="back" href="letters.html">
+            ← back to letters
+        </a>
+
+    </div>
+
+    <script>
+    localStorage.setItem("tiredRead", "true");
+</script>
+
+</body>
+
+</html>
